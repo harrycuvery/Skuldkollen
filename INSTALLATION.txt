@@ -4,7 +4,7 @@ Den här versionen innehåller knappen + Lägg till person och Ta bort. Befintli
 
 UPPDATERA GITHUB:
 1. Packa upp ZIP-filen i appen Filer på iPhone.
-2. Öppna GitHub-repositoryt Skuldkollen och gå till huvudmappen (main / root).
+2. Öppna GitHub-repositoryt Skuldkollen v3 och gå till huvudmappen (main / root).
 3. Ta bort den gamla ZIP-filen om du vill – den används inte av Pages.
 4. Välj Add file > Upload files och ladda upp filerna från den uppackade mappen direkt i repositoryts rot. Om GitHub frågar om att ersätta filer, välj att ersätta.
 5. Commit changes.
